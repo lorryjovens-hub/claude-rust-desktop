@@ -32,14 +32,14 @@
     "@tauri-apps/plugin-shell": "^2",
     "@tauri-apps/plugin-updater": "^2",
     "highlight.js": "^11.11.1",
-    "katex": "^0.18.2",
+    "katex": "^0.18.3",
     "lucide-react": "^0.563.0",
     "mermaid": "^11.16.1",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
     "react-is": "^19.2.5",
     "react-markdown": "9.0.1",
-    "react-router-dom": "^7.18.4",
+    "react-router-dom": "^7.18.7",
     "react-syntax-highlighter": "^16.1.0",
     "recharts": "^3.7.0",
     "rehype-katex": "^7.0.1",
@@ -65,7 +65,7 @@
     "postcss": "^8.5.30",
     "tailwindcss": "^4.3.3",
     "typescript": "^5.7.0",
-    "vite": "^6.4.4",
+    "vite": "^6.4.6",
     "vitest": "^5.0.4"
   }
 }
